@@ -1,12 +1,12 @@
 on:
-  pull_request_target:
+  pull_request_target: null
 
 name: Changelog check
 
 jobs:
   changelog:
     name: Changelog check
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Checkout sources
         uses: actions/checkout@v3
